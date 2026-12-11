@@ -1,7 +1,7 @@
 {
   "figcraft": "KalangoOS-DesignSystem.figcraft",
-  "sha256": "e085d41021fccd8b70ec1b0c8a264481b795e9fa9a8e89b49e8cb26e393186cb",
-  "bytes": 233916120,
+  "sha256": "715a47dd709a3c200caa032bee378424d8e3636abea17252dfbe21d6a545cfff",
+  "bytes": 233953232,
   "vitrine": [
     {
       "dir": "00-Capa",
@@ -26,7 +26,9 @@
       "dir": "17-Agentes-criar_e_governar",
       "files": [
         "Memória _o que o sistema sabe de você_ _ com o Kalango Mind _ claro.png",
-        "Memória _o que o sistema sabe de você_ _ com o Kalango Mind.png"
+        "Memória _o que o sistema sabe de você_ _ com o Kalango Mind.png",
+        "Memória _o que o sistema sabe de você_ _ sem o Kalango Mind _ claro.png",
+        "Memória _o que o sistema sabe de você_ _ sem o Kalango Mind.png"
       ]
     },
     {
