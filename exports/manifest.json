@@ -1,7 +1,7 @@
 {
   "figcraft": "KalangoOS-DesignSystem.figcraft",
-  "sha256": "435300bb17058d4d4a4a910f2e8020840da6b1b1b50b8f2f06ca72491d44574d",
-  "bytes": 207716510,
+  "sha256": "cad7e60950c4fb79eaf72a2e4bcfc909de881fdebc9ebed989693561e0f4a998",
+  "bytes": 233915801,
   "vitrine": [
     {
       "dir": "00-Capa",
@@ -13,6 +13,20 @@
       "dir": "01-Fundamentos",
       "files": [
         "Fundamentos.png"
+      ]
+    },
+    {
+      "dir": "16-Diálogos_do_sistema",
+      "files": [
+        "Abrir com _ portal do sistema _AppChooser_ _ claro.png",
+        "Abrir com _ portal do sistema _AppChooser_.png"
+      ]
+    },
+    {
+      "dir": "17-Agentes-criar_e_governar",
+      "files": [
+        "Memória _o que o sistema sabe de você_ _ com o Kalango Mind _ claro.png",
+        "Memória _o que o sistema sabe de você_ _ com o Kalango Mind.png"
       ]
     },
     {
@@ -498,10 +512,22 @@
         "Mind _ Estado _ vazio _ claro _ largo.png",
         "Mind _ Estado _ vazio _ estreito _480 px_.png",
         "Mind _ Estado _ vazio _ largo.png",
+        "Mind _ Explorador _ barra de foco _ claro _ estreito _480 px_.png",
+        "Mind _ Explorador _ barra de foco _ estreito _480 px_.png",
         "Mind _ Explorador _ claro _ estreito _480 px_.png",
         "Mind _ Explorador _ claro _ largo.png",
         "Mind _ Explorador _ estreito _480 px_.png",
         "Mind _ Explorador _ largo.png",
+        "Mind _ Explorador _ lista de vizinhos _ claro _ estreito _480 px_.png",
+        "Mind _ Explorador _ lista de vizinhos _ claro _ largo.png",
+        "Mind _ Explorador _ lista de vizinhos _ claro _ média _1024 px_.png",
+        "Mind _ Explorador _ lista de vizinhos _ estreito _480 px_.png",
+        "Mind _ Explorador _ lista de vizinhos _ largo.png",
+        "Mind _ Explorador _ lista de vizinhos _ média _1024 px_.png",
+        "Mind _ Explorador _ nada em foco _ claro _ largo.png",
+        "Mind _ Explorador _ nada em foco _ claro _ média _1024 px_.png",
+        "Mind _ Explorador _ nada em foco _ largo.png",
+        "Mind _ Explorador _ nada em foco _ média _1024 px_.png",
         "Mind _ Explorador _ nó com taint _ estreito _480 px_.png",
         "Mind _ Explorador _ nó com taint _ largo.png",
         "Mind _ Fila _ aprovado na memória _ estreito _480 px_.png",
@@ -528,8 +554,18 @@
         "Mind _ Permissões por agente _ largo.png",
         "Mind _ Por que você acredita nisso_ _ claro _ largo.png",
         "Mind _ Por que você acredita nisso_ _ largo.png",
+        "Mind _ Por quê _ nó escolhido e traço do passo _ claro _ estreito _480 px_.png",
+        "Mind _ Por quê _ nó escolhido e traço do passo _ claro _ largo.png",
+        "Mind _ Por quê _ nó escolhido e traço do passo _ claro _ média _1024 px_.png",
+        "Mind _ Por quê _ nó escolhido e traço do passo _ estreito _480 px_.png",
+        "Mind _ Por quê _ nó escolhido e traço do passo _ largo.png",
+        "Mind _ Por quê _ nó escolhido e traço do passo _ média _1024 px_.png",
         "Mind _ Por quê _ passo 2 de 3 _ claro _ estreito _480 px_.png",
         "Mind _ Por quê _ passo 2 de 3 _ estreito _480 px_.png",
+        "Mind _ Por quê _ passo clicado _ claro _ largo.png",
+        "Mind _ Por quê _ passo clicado _ claro _ média _1024 px_.png",
+        "Mind _ Por quê _ passo clicado _ largo.png",
+        "Mind _ Por quê _ passo clicado _ média _1024 px_.png",
         "Mind _ Primeiro uso _ estreito _480 px_.png",
         "Mind _ Primeiro uso _ largo.png",
         "Mind _ Quarentena _ estreito _480 px_.png",
