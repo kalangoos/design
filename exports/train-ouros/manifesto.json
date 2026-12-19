@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "7548c4b3d12d84d6f918ec024c1b6589e14a8a67f3176d169fc5897a0bf17ae3",
+ "figcraft_sha256": "ffd8cfc8e368094b4ecbe9039bc509ecd48c16f9cdc963442e8be7a42be33f36",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -50,6 +50,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ambiente"
+  },
+  "ambiente-ficou-estreito-480": {
+   "frame": "Train · Ambiente · o que ficou · estreito (480 px)",
+   "frame_id": 652544,
+   "node_id": 652544,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "ambiente-ficou-largo": {
+   "frame": "Train · Ambiente · o que ficou · largo",
+   "frame_id": 652305,
+   "node_id": 652405,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "ambiente-indisponivel-estreito-480": {
    "frame": "Train · Ambiente · instalação indisponível · estreito (480 px)",
@@ -826,6 +842,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "consentimento-retomar-estreito-480": {
+   "frame": "Train · Consentimento · retomar · estreito (480 px)",
+   "frame_id": 653021,
+   "node_id": 653021,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "consentimento-retomar-largo": {
+   "frame": "Train · Consentimento · retomar · largo",
+   "frame_id": 652654,
+   "node_id": 652754,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "consentimentos-vazia-estreito-480": {
    "frame": "Train · Consentimentos · vazia · estreito (480 px)",
@@ -2042,6 +2074,22 @@
    "w": 480.0,
    "h": 860.0,
    "estado": "ciclo"
+  },
+  "trabalhos-interrompido-estreito-480": {
+   "frame": "Train · Trabalhos · interrompido · estreito (480 px)",
+   "frame_id": 650912,
+   "node_id": 650912,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "trabalhos-interrompido-largo": {
+   "frame": "Train · Trabalhos · interrompido · largo",
+   "frame_id": 650587,
+   "node_id": 650687,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "trabalhos-largo": {
    "frame": "Train · Trabalhos · largo",
