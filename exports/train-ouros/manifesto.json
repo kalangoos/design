@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "3ccc4ee11de91837c5ac9d67fa07863bf4c8c05eba111bba8bcef296cd575899",
+ "figcraft_sha256": "8a60187442451d6adfa7e5cc6b2c6efd759a53d31c96640cef5f7fe5e615d967",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -578,6 +578,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "compor-treino-indisponivel-estreito-480": {
+   "frame": "Train · Compor · treino indisponível · estreito (480 px)",
+   "frame_id": 645639,
+   "node_id": 645639,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "compor-treino-indisponivel-largo": {
+   "frame": "Train · Compor · treino indisponível · largo",
+   "frame_id": 645215,
+   "node_id": 645315,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "compor-vlm-sft-largo": {
    "frame": "Train · Compor · VLM SFT · largo",
@@ -1770,6 +1786,38 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "novo"
+  },
+  "rastro-esperando-estreito-480": {
+   "frame": "Train · Rastro · conteúdo esperando a chamada · estreito (480 px)",
+   "frame_id": 644625,
+   "node_id": 644625,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-esperando-largo": {
+   "frame": "Train · Rastro · conteúdo esperando a chamada · largo",
+   "frame_id": 644273,
+   "node_id": 644373,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-fora-do-turno-estreito-480": {
+   "frame": "Train · Rastro · fora do turno · estreito (480 px)",
+   "frame_id": 645096,
+   "node_id": 645096,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-fora-do-turno-largo": {
+   "frame": "Train · Rastro · fora do turno · largo",
+   "frame_id": 644741,
+   "node_id": 644841,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "rastro-interrompido-estreito-480": {
    "frame": "Train · Rastro · interrompido · estreito (480 px)",
