@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "c857a03c344dc5902587780c4b858f30cc53b432c673d24f8f5bda7eb5c2d1ad",
+ "figcraft_sha256": "3ccc4ee11de91837c5ac9d67fa07863bf4c8c05eba111bba8bcef296cd575899",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -1394,6 +1394,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "modelos-caso-a-caso-estreito-480": {
+   "frame": "Train · Modelos · candidato reprovado · caso a caso · estreito (480 px)",
+   "frame_id": 642427,
+   "node_id": 642427,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "caso a caso"
+  },
+  "modelos-caso-a-caso-largo": {
+   "frame": "Train · Modelos · candidato reprovado · caso a caso · largo",
+   "frame_id": 642061,
+   "node_id": 642161,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "caso a caso"
   },
   "modelos-fumaca-falhou-e-voltou-estreito-480": {
    "frame": "Train · Modelos · fumaça falhou e voltou · estreito (480 px)",
