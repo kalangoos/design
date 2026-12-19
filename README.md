@@ -20,7 +20,7 @@ Fonte visual do [KalangoOS](https://github.com/kalangoos/kalangoos): o arquivo F
 
 ## Kalango Train (página 38)
 
-Todas as telas do [Kalango Train](https://github.com/kalangoos/kalango-train) (treino do assistente com os dados da própria pessoa) ficam numa página só, `38 · Kalango Train`, organizada como a do Kalango Cast: cada tela com o título em cima, em seções, na ordem abaixo. Largo (janela de 1640 px na área de trabalho) e estreito (janela de 480 px) lado a lado; as versões em modo claro ficam no fim da página, em "Modo claro". PNGs em `exports/vitrine/38-Kalango_Train/`.
+Todas as telas do [Kalango Train](https://github.com/kalangoos/kalango-train) (treino do assistente com os dados da própria pessoa) ficam numa página só, `38 · Kalango Train`, organizada como a do Kalango Cast: cada tela com o título em cima, em seções, na ordem abaixo. Largo (janela de 1640 px na área de trabalho) e estreito (janela de 480 px) lado a lado; as versões em modo claro ficam no fim da página, em "Modo claro". PNGs em `exports/vitrine/38-Kalango_Train/`; em `exports/train-ouros/`, a janela 1:1 das telas que o app compara por pixel.
 
 | Seção | Conteúdo |
 |---|---|
@@ -39,6 +39,7 @@ Todas as telas do [Kalango Train](https://github.com/kalangoos/kalango-train) (t
 | Fluxos animados e microinterações | Quatro fluxos de protótipo (smart animate) e microinterações em laço |
 | Princípios de design | O que o Train não negocia |
 | Modo claro | Versões em modo claro das telas principais |
+| Dados reais: telas novas | Treino (SFT com LoRA) e Modelos (registro) com o que o app faz hoje, "Confirme que é você", nova pontuação, nova versão, rastro interrompido e avaliação congelada incompleta, escuro e claro |
 
 ## Kalango Mind (página 39)
 
