@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "0cc6882ca7b4f7c798e35bf2c7804813d3de3a4bc17bae05580d031e46ba9d4b",
+ "figcraft_sha256": "7ae7c4d15be694162fecdaf69ced70c21f4b135a9cecdeac6348d0c24978af00",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -54,7 +54,7 @@
   "compor-sft-com-lora-largo": {
    "frame": "Train · Compor · SFT com LoRA · largo",
    "frame_id": 613386,
-   "node_id": 613486,
+   "node_id": 625901,
    "w": 1640.0,
    "h": 930.0,
    "estado": "novo"
@@ -62,7 +62,7 @@
   "compor-sft-com-lora-largo-claro": {
    "frame": "Train · Compor · SFT com LoRA · largo · claro",
    "frame_id": 618786,
-   "node_id": 618886,
+   "node_id": 626450,
    "w": 1640.0,
    "h": 930.0,
    "estado": "novo"
