@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "ffd8cfc8e368094b4ecbe9039bc509ecd48c16f9cdc963442e8be7a42be33f36",
+ "figcraft_sha256": "c76ed662250f16b3aea72984bdddfcc8c00a4ab8be788c17869d96f15febfa73",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -2106,6 +2106,14 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "trabalhos-sem-memoria-largo": {
+   "frame": "Train · Trabalhos · falhou sem memória de vídeo · largo",
+   "frame_id": 654561,
+   "node_id": 654661,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "visao-geral-estreito-480": {
    "frame": "Train · Visão geral · estreito (480 px)",
