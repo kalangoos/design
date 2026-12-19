@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "7ae7c4d15be694162fecdaf69ced70c21f4b135a9cecdeac6348d0c24978af00",
+ "figcraft_sha256": "b0cf2ae78eb418fb11824269c6293205098fc55fdc46ef4f7a9c276bb4cb5c16",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -74,6 +74,22 @@
    "w": 480.0,
    "h": 860.0,
    "estado": "corrigido"
+  },
+  "configuracoes-importacao-com-turnos-sem-fim-estreito-480": {
+   "frame": "Train · Configurações · importação com turnos sem fim · estreito (480 px)",
+   "frame_id": 627255,
+   "node_id": 627255,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "configuracoes-importacao-com-turnos-sem-fim-largo": {
+   "frame": "Train · Configurações · importação com turnos sem fim · largo",
+   "frame_id": 627003,
+   "node_id": 627103,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
   },
   "configuracoes-largo": {
    "frame": "Train · Configurações · largo",
