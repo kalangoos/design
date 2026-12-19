@@ -39,7 +39,7 @@ Todas as telas do [Kalango Train](https://github.com/kalangoos/kalango-train) (t
 | Fluxos animados e microinterações | Quatro fluxos de protótipo (smart animate) e microinterações em laço |
 | Princípios de design | O que o Train não negocia |
 | Modo claro | Versões em modo claro das telas principais |
-| Dados reais: telas novas | Treino (SFT com LoRA) e Modelos (registro) com o que o app faz hoje, "Confirme que é você", nova pontuação, nova versão, rastro interrompido e avaliação congelada incompleta, escuro e claro |
+| Dados reais: telas novas | Treino (SFT com LoRA) e Modelos (registro) com o que o app faz hoje, "Confirme que é você", nova pontuação, nova versão, dar uma pontuação, rastro interrompido, itens que saíram por segredo (Conjuntos e Fila) e avaliação congelada incompleta, escuro e claro |
 
 ## Kalango Mind (página 39)
 

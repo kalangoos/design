@@ -1,7 +1,7 @@
 {
   "figcraft": "KalangoOS-DesignSystem.figcraft",
-  "sha256": "d530438e35b8f395c639f58aeb4f66d3e228b82ab6bf9ddb15b70463ec41e8cc",
-  "bytes": 234421790,
+  "sha256": "a5d1a8f2b7ff74a4197de55333aa09a632e0afe215c49a24e6f3daa816116893",
+  "bytes": 234551250,
   "vitrine": [
     {
       "dir": "00-Capa",
@@ -348,6 +348,10 @@
         "Train _ Diálogo _ confirme que é você _ senha errada _ estreito _480 px_.png",
         "Train _ Diálogo _ confirme que é você _ senha errada _ largo _ claro.png",
         "Train _ Diálogo _ confirme que é você _ senha errada _ largo.png",
+        "Train _ Diálogo _ dar uma pontuação _ estreito _480 px_ _ claro.png",
+        "Train _ Diálogo _ dar uma pontuação _ estreito _480 px_.png",
+        "Train _ Diálogo _ dar uma pontuação _ largo _ claro.png",
+        "Train _ Diálogo _ dar uma pontuação _ largo.png",
         "Train _ Diálogo _ excluir conjunto _ estreito _480 px_.png",
         "Train _ Diálogo _ excluir conjunto _ largo.png",
         "Train _ Diálogo _ modelo de fábrica _ estreito _480 px_.png",
@@ -402,6 +406,10 @@
         "Train _ Fila _ vazia _ largo.png",
         "Train _ Fila de aprovação _ largo _ claro.png",
         "Train _ Fila de aprovação _ largo.png",
+        "Train _ Fila de aprovação _ saíram por segredo _ estreito _480 px_ _ claro.png",
+        "Train _ Fila de aprovação _ saíram por segredo _ estreito _480 px_.png",
+        "Train _ Fila de aprovação _ saíram por segredo _ largo _ claro.png",
+        "Train _ Fila de aprovação _ saíram por segredo _ largo.png",
         "Train _ Gerações _ estreito _480 px_.png",
         "Train _ Gerações _ largo.png",
         "Train _ Laboratório de treino _ estreito _480 px_ _ claro.png",

@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "d530438e35b8f395c639f58aeb4f66d3e228b82ab6bf9ddb15b70463ec41e8cc",
+ "figcraft_sha256": "a5d1a8f2b7ff74a4197de55333aa09a632e0afe215c49a24e6f3daa816116893",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -283,6 +283,38 @@
    "h": 930.0,
    "estado": "novo"
   },
+  "dialogo-dar-uma-pontuacao-estreito-480": {
+   "frame": "Train · Diálogo · dar uma pontuação · estreito (480 px)",
+   "frame_id": 623804,
+   "node_id": 623804,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-estreito-480-claro": {
+   "frame": "Train · Diálogo · dar uma pontuação · estreito (480 px) · claro",
+   "frame_id": 623959,
+   "node_id": 623959,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-largo": {
+   "frame": "Train · Diálogo · dar uma pontuação · largo",
+   "frame_id": 623036,
+   "node_id": 623136,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-largo-claro": {
+   "frame": "Train · Diálogo · dar uma pontuação · largo · claro",
+   "frame_id": 623427,
+   "node_id": 623527,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
   "dialogo-excluir-conjunto-largo": {
    "frame": "Train · Diálogo · excluir conjunto · largo",
    "frame_id": 520924,
@@ -386,6 +418,38 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "corrigido"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-estreito-480": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · estreito (480 px)",
+   "frame_id": 624517,
+   "node_id": 624517,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-estreito-480-claro": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · estreito (480 px) · claro",
+   "frame_id": 625078,
+   "node_id": 625078,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-largo": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · largo",
+   "frame_id": 624104,
+   "node_id": 624204,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-largo-claro": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · largo · claro",
+   "frame_id": 624665,
+   "node_id": 624765,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
   },
   "fila-vazia-estreito-480": {
    "frame": "Train · Fila · vazia · estreito (480 px)",
@@ -649,7 +713,7 @@
    "node_id": 527109,
    "w": 480.0,
    "h": 860.0,
-   "estado": "igual"
+   "estado": "corrigido"
   },
   "rastro-em-andamento-estreito-480-claro": {
    "frame": "Train · Rastro · em andamento · estreito (480 px) · claro",
@@ -665,7 +729,7 @@
    "node_id": 524761,
    "w": 1640.0,
    "h": 930.0,
-   "estado": "igual"
+   "estado": "corrigido"
   },
   "rastro-em-andamento-largo-claro": {
    "frame": "Train · Rastro · em andamento · largo · claro",
