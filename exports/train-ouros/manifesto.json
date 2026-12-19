@@ -1,15 +1,143 @@
 {
- "figcraft_sha256": "2c970371fce111bea645849079d19e4bd850bab26cede339183c4f4437ba6809",
+ "figcraft_sha256": "cad8faa32758209a9f49721d9e19817937d05ff4f904658ad7e13b83be6960a8",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
+  "ambiente-cancelado-estreito-480": {
+   "frame": "Train · Ambiente · cancelado · estreito (480 px)",
+   "frame_id": 636840,
+   "node_id": 636840,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-cancelado-largo": {
+   "frame": "Train · Ambiente · cancelado · largo",
+   "frame_id": 634524,
+   "node_id": 634624,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-conferindo-estreito-480": {
+   "frame": "Train · Ambiente · conferindo · estreito (480 px)",
+   "frame_id": 636415,
+   "node_id": 636415,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-conferindo-largo": {
+   "frame": "Train · Ambiente · conferindo · largo",
+   "frame_id": 632660,
+   "node_id": 632760,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-falha-de-hash-estreito-480": {
+   "frame": "Train · Ambiente · falha de hash · estreito (480 px)",
+   "frame_id": 543147,
+   "node_id": 543147,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-falha-de-hash-largo": {
+   "frame": "Train · Ambiente · falha de hash · largo",
+   "frame_id": 542237,
+   "node_id": 542337,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-indisponivel-estreito-480": {
+   "frame": "Train · Ambiente · instalação indisponível · estreito (480 px)",
+   "frame_id": 637435,
+   "node_id": 637435,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-indisponivel-largo": {
+   "frame": "Train · Ambiente · instalação indisponível · largo",
+   "frame_id": 635510,
+   "node_id": 635610,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-instalando-estreito-480": {
+   "frame": "Train · Ambiente · instalando · estreito (480 px)",
+   "frame_id": 543059,
+   "node_id": 543059,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-instalando-largo": {
+   "frame": "Train · Ambiente · instalando · largo",
+   "frame_id": 542014,
+   "node_id": 542114,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-estreito-480": {
+   "frame": "Train · Ambiente · Python não instalado · estreito (480 px)",
+   "frame_id": 543021,
+   "node_id": 543021,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-estreito-480-claro": {
+   "frame": "Train · Ambiente · Python não instalado · estreito (480 px) · claro",
+   "frame_id": 558217,
+   "node_id": 558217,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-largo": {
+   "frame": "Train · Ambiente · Python não instalado · largo",
+   "frame_id": 541841,
+   "node_id": 541941,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-largo-claro": {
+   "frame": "Train · Ambiente · Python não instalado · largo · claro",
+   "frame_id": 558050,
+   "node_id": 558150,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-treinou-estreito-480": {
+   "frame": "Train · Ambiente · não treinou · estreito (480 px)",
+   "frame_id": 631102,
+   "node_id": 631102,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-treinou-largo": {
+   "frame": "Train · Ambiente · não treinou · largo",
+   "frame_id": 630161,
+   "node_id": 630261,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
   "ambiente-pronto-estreito-480": {
    "frame": "Train · Ambiente · pronto · estreito (480 px)",
    "frame_id": 543328,
    "node_id": 543328,
    "w": 480.0,
    "h": 860.0,
-   "estado": "ciclo"
+   "estado": "ambiente"
   },
   "ambiente-pronto-largo": {
    "frame": "Train · Ambiente · pronto · largo",
@@ -17,7 +145,7 @@
    "node_id": 542788,
    "w": 1640.0,
    "h": 930.0,
-   "estado": "ciclo"
+   "estado": "ambiente"
   },
   "ambiente-python-nao-instalado-estreito-480": {
    "frame": "Train · Ambiente · Python não instalado · estreito (480 px)",
@@ -50,6 +178,70 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "ambiente-reparar-estreito-480": {
+   "frame": "Train · Ambiente · reparar · estreito (480 px)",
+   "frame_id": 637267,
+   "node_id": 637267,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-reparar-largo": {
+   "frame": "Train · Ambiente · reparar · largo",
+   "frame_id": 635211,
+   "node_id": 635311,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-espaco-estreito-480": {
+   "frame": "Train · Ambiente · sem espaço · estreito (480 px)",
+   "frame_id": 543230,
+   "node_id": 543230,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-espaco-largo": {
+   "frame": "Train · Ambiente · sem espaço · largo",
+   "frame_id": 542455,
+   "node_id": 542555,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-rede-estreito-480": {
+   "frame": "Train · Ambiente · sem rede · estreito (480 px)",
+   "frame_id": 630930,
+   "node_id": 630930,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-rede-largo": {
+   "frame": "Train · Ambiente · sem rede · largo",
+   "frame_id": 628672,
+   "node_id": 628772,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-servidor-recusou-estreito-480": {
+   "frame": "Train · Ambiente · servidor recusou · estreito (480 px)",
+   "frame_id": 637017,
+   "node_id": 637017,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-servidor-recusou-largo": {
+   "frame": "Train · Ambiente · servidor recusou · largo",
+   "frame_id": 634832,
+   "node_id": 634932,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
   },
   "avaliacoes-estreito-480": {
    "frame": "Train · Avaliações · estreito (480 px)",
@@ -290,6 +482,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "compor-sem-ambiente-estreito-480": {
+   "frame": "Train · Compor · ambiente não instalado · estreito (480 px)",
+   "frame_id": 639182,
+   "node_id": 639182,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "compor-sem-ambiente-largo": {
+   "frame": "Train · Compor · ambiente não instalado · largo",
+   "frame_id": 638752,
+   "node_id": 638852,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
   },
   "compor-sem-conjunto-exportado-estreito-480": {
    "frame": "Train · Compor · sem conjunto exportado · estreito (480 px)",
@@ -731,6 +939,22 @@
    "h": 930.0,
    "estado": "corrigido"
   },
+  "dialogo-licencas-estreito-480": {
+   "frame": "Train · Diálogo · licenças do ambiente · estreito (480 px)",
+   "frame_id": 638266,
+   "node_id": 638266,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "dialogo-licencas-largo": {
+   "frame": "Train · Diálogo · licenças do ambiente · largo",
+   "frame_id": 638016,
+   "node_id": 638116,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
   "dialogo-modelo-de-fabrica-estreito-480": {
    "frame": "Train · Diálogo · modelo de fábrica · estreito (480 px)",
    "frame_id": 522535,
@@ -811,6 +1035,22 @@
    "h": 930.0,
    "estado": "novo"
   },
+  "dialogo-remover-estreito-480": {
+   "frame": "Train · Diálogo · remover o ambiente · estreito (480 px)",
+   "frame_id": 637913,
+   "node_id": 637913,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "dialogo-remover-largo": {
+   "frame": "Train · Diálogo · remover o ambiente · largo",
+   "frame_id": 637681,
+   "node_id": 637781,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
   "dialogo-restaurar-ponto-estreito-480": {
    "frame": "Train · Diálogo · restaurar ponto · estreito (480 px)",
    "frame_id": 522429,
@@ -826,6 +1066,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "dialogo-termos-estreito-480": {
+   "frame": "Train · Diálogo · termos da NVIDIA · estreito (480 px)",
+   "frame_id": 638634,
+   "node_id": 638634,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "dialogo-termos-largo": {
+   "frame": "Train · Diálogo · termos da NVIDIA · largo",
+   "frame_id": 638387,
+   "node_id": 638487,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
   },
   "divisoes-avaliacao-nao-selada-estreito-480": {
    "frame": "Train · Divisões · avaliação não selada · estreito (480 px)",
