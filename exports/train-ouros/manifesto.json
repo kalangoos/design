@@ -1,5 +1,5 @@
 {
- "figcraft_sha256": "7f62ac9240228aaedc93ea7e4737533924388bcdbc43b83f94456fbc272ea0e9",
+ "figcraft_sha256": "7548c4b3d12d84d6f918ec024c1b6589e14a8a67f3176d169fc5897a0bf17ae3",
  "figcraft": "0.20.0",
  "scale": 1,
  "variants": {
@@ -242,6 +242,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ambiente"
+  },
+  "avaliacoes-caso-a-caso-estreito-480": {
+   "frame": "Train · Avaliações · caso a caso · estreito (480 px)",
+   "frame_id": 648557,
+   "node_id": 648557,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "avaliacoes-caso-a-caso-largo": {
+   "frame": "Train · Avaliações · caso a caso · largo",
+   "frame_id": 648200,
+   "node_id": 648300,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "avaliacoes-estreito-480": {
    "frame": "Train · Avaliações · estreito (480 px)",
@@ -602,6 +618,22 @@
    "w": 1640.0,
    "h": 930.0,
    "estado": "ciclo"
+  },
+  "configuracoes-ajustes-ilegiveis-estreito-480": {
+   "frame": "Train · Configurações · ajustes ilegíveis · estreito (480 px)",
+   "frame_id": 649635,
+   "node_id": 649635,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "configuracoes-ajustes-ilegiveis-largo": {
+   "frame": "Train · Configurações · ajustes ilegíveis · largo",
+   "frame_id": 649376,
+   "node_id": 649476,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
   },
   "configuracoes-estreito-480": {
    "frame": "Train · Configurações · estreito (480 px)",
