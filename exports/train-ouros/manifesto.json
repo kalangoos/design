@@ -1,0 +1,2191 @@
+{
+ "figcraft_sha256": "c76ed662250f16b3aea72984bdddfcc8c00a4ab8be788c17869d96f15febfa73",
+ "figcraft": "0.20.0",
+ "scale": 1,
+ "variants": {
+  "ambiente-cancelado-estreito-480": {
+   "frame": "Train · Ambiente · cancelado · estreito (480 px)",
+   "frame_id": 636840,
+   "node_id": 636840,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-cancelado-largo": {
+   "frame": "Train · Ambiente · cancelado · largo",
+   "frame_id": 634524,
+   "node_id": 634624,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-conferindo-estreito-480": {
+   "frame": "Train · Ambiente · conferindo · estreito (480 px)",
+   "frame_id": 636415,
+   "node_id": 636415,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-conferindo-largo": {
+   "frame": "Train · Ambiente · conferindo · largo",
+   "frame_id": 632660,
+   "node_id": 632760,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-falha-de-hash-estreito-480": {
+   "frame": "Train · Ambiente · falha de hash · estreito (480 px)",
+   "frame_id": 543147,
+   "node_id": 543147,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-falha-de-hash-largo": {
+   "frame": "Train · Ambiente · falha de hash · largo",
+   "frame_id": 542237,
+   "node_id": 542337,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-ficou-estreito-480": {
+   "frame": "Train · Ambiente · o que ficou · estreito (480 px)",
+   "frame_id": 652544,
+   "node_id": 652544,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "ambiente-ficou-largo": {
+   "frame": "Train · Ambiente · o que ficou · largo",
+   "frame_id": 652305,
+   "node_id": 652405,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "ambiente-indisponivel-estreito-480": {
+   "frame": "Train · Ambiente · instalação indisponível · estreito (480 px)",
+   "frame_id": 637435,
+   "node_id": 637435,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-indisponivel-largo": {
+   "frame": "Train · Ambiente · instalação indisponível · largo",
+   "frame_id": 635510,
+   "node_id": 635610,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-instalando-estreito-480": {
+   "frame": "Train · Ambiente · instalando · estreito (480 px)",
+   "frame_id": 543059,
+   "node_id": 543059,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-instalando-largo": {
+   "frame": "Train · Ambiente · instalando · largo",
+   "frame_id": 542014,
+   "node_id": 542114,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-estreito-480": {
+   "frame": "Train · Ambiente · Python não instalado · estreito (480 px)",
+   "frame_id": 543021,
+   "node_id": 543021,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-estreito-480-claro": {
+   "frame": "Train · Ambiente · Python não instalado · estreito (480 px) · claro",
+   "frame_id": 558217,
+   "node_id": 558217,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-largo": {
+   "frame": "Train · Ambiente · Python não instalado · largo",
+   "frame_id": 541841,
+   "node_id": 541941,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-instalado-largo-claro": {
+   "frame": "Train · Ambiente · Python não instalado · largo · claro",
+   "frame_id": 558050,
+   "node_id": 558150,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-treinou-estreito-480": {
+   "frame": "Train · Ambiente · não treinou · estreito (480 px)",
+   "frame_id": 631102,
+   "node_id": 631102,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-nao-treinou-largo": {
+   "frame": "Train · Ambiente · não treinou · largo",
+   "frame_id": 630161,
+   "node_id": 630261,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-pronto-estreito-480": {
+   "frame": "Train · Ambiente · pronto · estreito (480 px)",
+   "frame_id": 543328,
+   "node_id": 543328,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-pronto-largo": {
+   "frame": "Train · Ambiente · pronto · largo",
+   "frame_id": 542688,
+   "node_id": 542788,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-python-nao-instalado-estreito-480": {
+   "frame": "Train · Ambiente · Python não instalado · estreito (480 px)",
+   "frame_id": 543021,
+   "node_id": 543021,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "ambiente-python-nao-instalado-estreito-480-claro": {
+   "frame": "Train · Ambiente · Python não instalado · estreito (480 px) · claro",
+   "frame_id": 558217,
+   "node_id": 558217,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "ambiente-python-nao-instalado-largo": {
+   "frame": "Train · Ambiente · Python não instalado · largo",
+   "frame_id": 541841,
+   "node_id": 541941,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "ambiente-python-nao-instalado-largo-claro": {
+   "frame": "Train · Ambiente · Python não instalado · largo · claro",
+   "frame_id": 558050,
+   "node_id": 558150,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "ambiente-reparar-estreito-480": {
+   "frame": "Train · Ambiente · reparar · estreito (480 px)",
+   "frame_id": 637267,
+   "node_id": 637267,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-reparar-largo": {
+   "frame": "Train · Ambiente · reparar · largo",
+   "frame_id": 635211,
+   "node_id": 635311,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-espaco-estreito-480": {
+   "frame": "Train · Ambiente · sem espaço · estreito (480 px)",
+   "frame_id": 543230,
+   "node_id": 543230,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-espaco-largo": {
+   "frame": "Train · Ambiente · sem espaço · largo",
+   "frame_id": 542455,
+   "node_id": 542555,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-rede-estreito-480": {
+   "frame": "Train · Ambiente · sem rede · estreito (480 px)",
+   "frame_id": 630930,
+   "node_id": 630930,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-sem-rede-largo": {
+   "frame": "Train · Ambiente · sem rede · largo",
+   "frame_id": 628672,
+   "node_id": 628772,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "ambiente-servidor-recusou-estreito-480": {
+   "frame": "Train · Ambiente · servidor recusou · estreito (480 px)",
+   "frame_id": 637017,
+   "node_id": 637017,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "ambiente-servidor-recusou-largo": {
+   "frame": "Train · Ambiente · servidor recusou · largo",
+   "frame_id": 634832,
+   "node_id": 634932,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "avaliacoes-caso-a-caso-estreito-480": {
+   "frame": "Train · Avaliações · caso a caso · estreito (480 px)",
+   "frame_id": 648557,
+   "node_id": 648557,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "avaliacoes-caso-a-caso-largo": {
+   "frame": "Train · Avaliações · caso a caso · largo",
+   "frame_id": 648200,
+   "node_id": 648300,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "avaliacoes-estreito-480": {
+   "frame": "Train · Avaliações · estreito (480 px)",
+   "frame_id": 539934,
+   "node_id": 539934,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "avaliacoes-falha-em-caso-nunca-estreito-480": {
+   "frame": "Train · Avaliações · falha em caso nunca · estreito (480 px)",
+   "frame_id": 540153,
+   "node_id": 540153,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "avaliacoes-falha-em-caso-nunca-largo": {
+   "frame": "Train · Avaliações · falha em caso nunca · largo",
+   "frame_id": 538662,
+   "node_id": 538762,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "avaliacoes-largo": {
+   "frame": "Train · Avaliações · largo",
+   "frame_id": 538061,
+   "node_id": 538161,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "avaliacoes-largo-claro": {
+   "frame": "Train · Avaliações · largo · claro",
+   "frame_id": 557057,
+   "node_id": 557157,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "avaliacoes-rodando-estreito-480": {
+   "frame": "Train · Avaliações · rodando · estreito (480 px)",
+   "frame_id": 540039,
+   "node_id": 540039,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "avaliacoes-rodando-largo": {
+   "frame": "Train · Avaliações · rodando · largo",
+   "frame_id": 538357,
+   "node_id": 538457,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "backends-remotos-estreito-480": {
+   "frame": "Train · Backends remotos · estreito (480 px)",
+   "frame_id": 541293,
+   "node_id": 541293,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "backends-remotos-largo": {
+   "frame": "Train · Backends remotos · largo",
+   "frame_id": 540595,
+   "node_id": 540695,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "backends-remotos-largo-claro": {
+   "frame": "Train · Backends remotos · largo · claro",
+   "frame_id": 557577,
+   "node_id": 557677,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "backends-sem-conta-estreito-480": {
+   "frame": "Train · Backends · sem conta · estreito (480 px)",
+   "frame_id": 541488,
+   "node_id": 541488,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "backends-sem-conta-largo": {
+   "frame": "Train · Backends · sem conta · largo",
+   "frame_id": 541060,
+   "node_id": 541160,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "comparar-a-b-estreito-480": {
+   "frame": "Train · Comparar A/B · estreito (480 px)",
+   "frame_id": 522719,
+   "node_id": 522719,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "comparar-a-b-largo": {
+   "frame": "Train · Comparar A/B · largo",
+   "frame_id": 521314,
+   "node_id": 521414,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "comparar-a-b-largo-claro": {
+   "frame": "Train · Comparar A/B · largo · claro",
+   "frame_id": 553426,
+   "node_id": 553526,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "comparar-empate-estreito-480": {
+   "frame": "Train · Comparar · empate · estreito (480 px)",
+   "frame_id": 522839,
+   "node_id": 522839,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "comparar-empate-largo": {
+   "frame": "Train · Comparar · empate · largo",
+   "frame_id": 521596,
+   "node_id": 521696,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-dpo-estreito-480": {
+   "frame": "Train · Compor · DPO · estreito (480 px)",
+   "frame_id": 534783,
+   "node_id": 534783,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-dpo-estreito-480-claro": {
+   "frame": "Train · Compor · DPO · estreito (480 px) · claro",
+   "frame_id": 555925,
+   "node_id": 555925,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-dpo-largo": {
+   "frame": "Train · Compor · DPO · largo",
+   "frame_id": 530480,
+   "node_id": 530580,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-dpo-largo-claro": {
+   "frame": "Train · Compor · DPO · largo · claro",
+   "frame_id": 555504,
+   "node_id": 555604,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-dpo-yaml-estreito-480": {
+   "frame": "Train · Compor · DPO · YAML · estreito (480 px)",
+   "frame_id": 534981,
+   "node_id": 534981,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-embedding-largo": {
+   "frame": "Train · Compor · Embedding · largo",
+   "frame_id": 532237,
+   "node_id": 532337,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-grpo-estreito-480": {
+   "frame": "Train · Compor · GRPO · estreito (480 px)",
+   "frame_id": 535252,
+   "node_id": 535252,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-grpo-largo": {
+   "frame": "Train · Compor · GRPO · largo",
+   "frame_id": 531340,
+   "node_id": 531440,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-kto-chave-desconhecida-estreito-480": {
+   "frame": "Train · Compor · KTO · chave desconhecida · estreito (480 px)",
+   "frame_id": 535672,
+   "node_id": 535672,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-kto-chave-desconhecida-largo": {
+   "frame": "Train · Compor · KTO · chave desconhecida · largo",
+   "frame_id": 533496,
+   "node_id": 533596,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-moe-sft-so-configuracao-estreito-480": {
+   "frame": "Train · Compor · MoE SFT · só configuração · estreito (480 px)",
+   "frame_id": 535465,
+   "node_id": 535465,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-moe-sft-so-configuracao-largo": {
+   "frame": "Train · Compor · MoE SFT · só configuração · largo",
+   "frame_id": 533064,
+   "node_id": 533164,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-qat-largo": {
+   "frame": "Train · Compor · QAT · largo",
+   "frame_id": 533927,
+   "node_id": 534027,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-sem-ambiente-estreito-480": {
+   "frame": "Train · Compor · ambiente não instalado · estreito (480 px)",
+   "frame_id": 639182,
+   "node_id": 639182,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "compor-sem-ambiente-largo": {
+   "frame": "Train · Compor · ambiente não instalado · largo",
+   "frame_id": 638752,
+   "node_id": 638852,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "compor-sem-conjunto-exportado-estreito-480": {
+   "frame": "Train · Compor · sem conjunto exportado · estreito (480 px)",
+   "frame_id": 617325,
+   "node_id": 617325,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "compor-sem-conjunto-exportado-estreito-480-claro": {
+   "frame": "Train · Compor · sem conjunto exportado · estreito (480 px) · claro",
+   "frame_id": 621538,
+   "node_id": 621538,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "compor-sem-conjunto-exportado-largo": {
+   "frame": "Train · Compor · sem conjunto exportado · largo",
+   "frame_id": 613894,
+   "node_id": 613994,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "compor-sem-conjunto-exportado-largo-claro": {
+   "frame": "Train · Compor · sem conjunto exportado · largo · claro",
+   "frame_id": 619020,
+   "node_id": 619120,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "compor-sft-com-lora-estreito-480": {
+   "frame": "Train · Compor · SFT com LoRA · estreito (480 px)",
+   "frame_id": 617044,
+   "node_id": 617044,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "compor-sft-com-lora-estreito-480-claro": {
+   "frame": "Train · Compor · SFT com LoRA · estreito (480 px) · claro",
+   "frame_id": 621437,
+   "node_id": 621437,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "compor-sft-com-lora-largo": {
+   "frame": "Train · Compor · SFT com LoRA · largo",
+   "frame_id": 613386,
+   "node_id": 625901,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "compor-sft-com-lora-largo-claro": {
+   "frame": "Train · Compor · SFT com LoRA · largo · claro",
+   "frame_id": 618786,
+   "node_id": 626450,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "compor-sft-completo-vram-acima-do-teto-estreito-480": {
+   "frame": "Train · Compor · SFT completo · VRAM acima do teto · estreito (480 px)",
+   "frame_id": 535054,
+   "node_id": 535054,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "compor-sft-completo-vram-acima-do-teto-largo": {
+   "frame": "Train · Compor · SFT completo · VRAM acima do teto · largo",
+   "frame_id": 530907,
+   "node_id": 531007,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "compor-treino-indisponivel-estreito-480": {
+   "frame": "Train · Compor · treino indisponível · estreito (480 px)",
+   "frame_id": 645639,
+   "node_id": 645639,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "compor-treino-indisponivel-largo": {
+   "frame": "Train · Compor · treino indisponível · largo",
+   "frame_id": 645215,
+   "node_id": 645315,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "compor-vlm-sft-largo": {
+   "frame": "Train · Compor · VLM SFT · largo",
+   "frame_id": 532639,
+   "node_id": 532739,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "configuracoes-ajustes-ilegiveis-estreito-480": {
+   "frame": "Train · Configurações · ajustes ilegíveis · estreito (480 px)",
+   "frame_id": 649635,
+   "node_id": 649635,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "configuracoes-ajustes-ilegiveis-largo": {
+   "frame": "Train · Configurações · ajustes ilegíveis · largo",
+   "frame_id": 649376,
+   "node_id": 649476,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "configuracoes-estreito-480": {
+   "frame": "Train · Configurações · estreito (480 px)",
+   "frame_id": 542901,
+   "node_id": 542901,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "configuracoes-importacao-com-turnos-sem-fim-estreito-480": {
+   "frame": "Train · Configurações · importação com turnos sem fim · estreito (480 px)",
+   "frame_id": 627255,
+   "node_id": 627255,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "configuracoes-importacao-com-turnos-sem-fim-largo": {
+   "frame": "Train · Configurações · importação com turnos sem fim · largo",
+   "frame_id": 627003,
+   "node_id": 627103,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "configuracoes-largo": {
+   "frame": "Train · Configurações · largo",
+   "frame_id": 541586,
+   "node_id": 541686,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "configuracoes-largo-claro": {
+   "frame": "Train · Configurações · largo · claro",
+   "frame_id": 557801,
+   "node_id": 557901,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-avaliacao-incompleta-estreito-480": {
+   "frame": "Train · Conjuntos · avaliação incompleta · estreito (480 px)",
+   "frame_id": 618577,
+   "node_id": 618577,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "conjuntos-avaliacao-incompleta-estreito-480-claro": {
+   "frame": "Train · Conjuntos · avaliação incompleta · estreito (480 px) · claro",
+   "frame_id": 622328,
+   "node_id": 622328,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "conjuntos-avaliacao-incompleta-largo": {
+   "frame": "Train · Conjuntos · avaliação incompleta · largo",
+   "frame_id": 616621,
+   "node_id": 616721,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "conjuntos-avaliacao-incompleta-largo-claro": {
+   "frame": "Train · Conjuntos · avaliação incompleta · largo · claro",
+   "frame_id": 621057,
+   "node_id": 621157,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "conjuntos-contaminacao-estreito-480": {
+   "frame": "Train · Conjuntos · contaminação · estreito (480 px)",
+   "frame_id": 530050,
+   "node_id": 530050,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-contaminacao-estreito-480-claro": {
+   "frame": "Train · Conjuntos · contaminação · estreito (480 px) · claro",
+   "frame_id": 555314,
+   "node_id": 555314,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-contaminacao-largo": {
+   "frame": "Train · Conjuntos · contaminação · largo",
+   "frame_id": 528470,
+   "node_id": 528570,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-contaminacao-largo-claro": {
+   "frame": "Train · Conjuntos · contaminação · largo · claro",
+   "frame_id": 554906,
+   "node_id": 555006,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-detalhe-estreito-480": {
+   "frame": "Train · Conjuntos · detalhe · estreito (480 px)",
+   "frame_id": 529734,
+   "node_id": 529734,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-largo": {
+   "frame": "Train · Conjuntos · largo",
+   "frame_id": 527722,
+   "node_id": 527822,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-selado-estreito-480": {
+   "frame": "Train · Conjuntos · selado · estreito (480 px)",
+   "frame_id": 529889,
+   "node_id": 529889,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-selado-largo": {
+   "frame": "Train · Conjuntos · selado · largo",
+   "frame_id": 528093,
+   "node_id": 528193,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "conjuntos-vazio-estreito-480": {
+   "frame": "Train · Conjuntos · vazio · estreito (480 px)",
+   "frame_id": 530240,
+   "node_id": 530240,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "conjuntos-vazio-largo": {
+   "frame": "Train · Conjuntos · vazio · largo",
+   "frame_id": 528884,
+   "node_id": 528984,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "consentimento-de-treino-estreito-480": {
+   "frame": "Train · Consentimento de treino · estreito (480 px)",
+   "frame_id": 517627,
+   "node_id": 517627,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "consentimento-de-treino-estreito-480-claro": {
+   "frame": "Train · Consentimento de treino · estreito (480 px) · claro",
+   "frame_id": 552252,
+   "node_id": 552252,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "consentimento-de-treino-largo": {
+   "frame": "Train · Consentimento de treino · largo",
+   "frame_id": 514230,
+   "node_id": 514330,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "consentimento-de-treino-largo-claro": {
+   "frame": "Train · Consentimento de treino · largo · claro",
+   "frame_id": 551895,
+   "node_id": 551995,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "consentimento-licenca-pendente-largo": {
+   "frame": "Train · Consentimento · licença pendente · largo",
+   "frame_id": 514965,
+   "node_id": 515065,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "consentimento-retomar-estreito-480": {
+   "frame": "Train · Consentimento · retomar · estreito (480 px)",
+   "frame_id": 653021,
+   "node_id": 653021,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "consentimento-retomar-largo": {
+   "frame": "Train · Consentimento · retomar · largo",
+   "frame_id": 652654,
+   "node_id": 652754,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "consentimentos-vazia-estreito-480": {
+   "frame": "Train · Consentimentos · vazia · estreito (480 px)",
+   "frame_id": 518081,
+   "node_id": 518081,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "consentimentos-vazia-largo": {
+   "frame": "Train · Consentimentos · vazia · largo",
+   "frame_id": 515935,
+   "node_id": 516035,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "dialogo-cessao-da-gpu-estreito-480": {
+   "frame": "Train · Diálogo · cessão da GPU · estreito (480 px)",
+   "frame_id": 518317,
+   "node_id": 518317,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "dialogo-cessao-da-gpu-largo": {
+   "frame": "Train · Diálogo · cessão da GPU · largo",
+   "frame_id": 516576,
+   "node_id": 516676,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "dialogo-confirmar-promocao-estreito-480": {
+   "frame": "Train · Diálogo · confirmar promoção · estreito (480 px)",
+   "frame_id": 522316,
+   "node_id": 522316,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "dialogo-confirmar-promocao-largo": {
+   "frame": "Train · Diálogo · confirmar promoção · largo",
+   "frame_id": 519889,
+   "node_id": 519989,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "dialogo-confirmar-promocao-largo-claro": {
+   "frame": "Train · Diálogo · confirmar promoção · largo · claro",
+   "frame_id": 553082,
+   "node_id": 553182,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "dialogo-confirme-que-e-voce-estreito-480": {
+   "frame": "Train · Diálogo · confirme que é você · estreito (480 px)",
+   "frame_id": 617957,
+   "node_id": 617957,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-estreito-480-claro": {
+   "frame": "Train · Diálogo · confirme que é você · estreito (480 px) · claro",
+   "frame_id": 621792,
+   "node_id": 621792,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-largo": {
+   "frame": "Train · Diálogo · confirme que é você · largo",
+   "frame_id": 615216,
+   "node_id": 615316,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-largo-claro": {
+   "frame": "Train · Diálogo · confirme que é você · largo · claro",
+   "frame_id": 619736,
+   "node_id": 619836,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-senha-errada-estreito-480": {
+   "frame": "Train · Diálogo · confirme que é você · senha errada · estreito (480 px)",
+   "frame_id": 618091,
+   "node_id": 618091,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-senha-errada-estreito-480-claro": {
+   "frame": "Train · Diálogo · confirme que é você · senha errada · estreito (480 px) · claro",
+   "frame_id": 621912,
+   "node_id": 621912,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-senha-errada-largo": {
+   "frame": "Train · Diálogo · confirme que é você · senha errada · largo",
+   "frame_id": 615483,
+   "node_id": 615583,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-confirme-que-e-voce-senha-errada-largo-claro": {
+   "frame": "Train · Diálogo · confirme que é você · senha errada · largo · claro",
+   "frame_id": 619989,
+   "node_id": 620089,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-estreito-480": {
+   "frame": "Train · Diálogo · dar uma pontuação · estreito (480 px)",
+   "frame_id": 623804,
+   "node_id": 623804,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-estreito-480-claro": {
+   "frame": "Train · Diálogo · dar uma pontuação · estreito (480 px) · claro",
+   "frame_id": 623959,
+   "node_id": 623959,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-largo": {
+   "frame": "Train · Diálogo · dar uma pontuação · largo",
+   "frame_id": 623036,
+   "node_id": 623136,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-dar-uma-pontuacao-largo-claro": {
+   "frame": "Train · Diálogo · dar uma pontuação · largo · claro",
+   "frame_id": 623427,
+   "node_id": 623527,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-excluir-conjunto-largo": {
+   "frame": "Train · Diálogo · excluir conjunto · largo",
+   "frame_id": 520924,
+   "node_id": 521024,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "dialogo-licencas-estreito-480": {
+   "frame": "Train · Diálogo · licenças do ambiente · estreito (480 px)",
+   "frame_id": 638266,
+   "node_id": 638266,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "dialogo-licencas-largo": {
+   "frame": "Train · Diálogo · licenças do ambiente · largo",
+   "frame_id": 638016,
+   "node_id": 638116,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "dialogo-modelo-de-fabrica-estreito-480": {
+   "frame": "Train · Diálogo · modelo de fábrica · estreito (480 px)",
+   "frame_id": 522535,
+   "node_id": 522535,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "dialogo-modelo-de-fabrica-largo": {
+   "frame": "Train · Diálogo · modelo de fábrica · largo",
+   "frame_id": 520580,
+   "node_id": 520680,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "dialogo-nova-pontuacao-estreito-480": {
+   "frame": "Train · Diálogo · nova pontuação · estreito (480 px)",
+   "frame_id": 618226,
+   "node_id": 618226,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-pontuacao-estreito-480-claro": {
+   "frame": "Train · Diálogo · nova pontuação · estreito (480 px) · claro",
+   "frame_id": 622033,
+   "node_id": 622033,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-pontuacao-largo": {
+   "frame": "Train · Diálogo · nova pontuação · largo",
+   "frame_id": 615751,
+   "node_id": 615851,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-pontuacao-largo-claro": {
+   "frame": "Train · Diálogo · nova pontuação · largo · claro",
+   "frame_id": 620243,
+   "node_id": 620343,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-versao-estreito-480": {
+   "frame": "Train · Diálogo · nova versão · estreito (480 px)",
+   "frame_id": 618363,
+   "node_id": 618363,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-versao-estreito-480-claro": {
+   "frame": "Train · Diálogo · nova versão · estreito (480 px) · claro",
+   "frame_id": 622156,
+   "node_id": 622156,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-versao-largo": {
+   "frame": "Train · Diálogo · nova versão · largo",
+   "frame_id": 616017,
+   "node_id": 616117,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-nova-versao-largo-claro": {
+   "frame": "Train · Diálogo · nova versão · largo · claro",
+   "frame_id": 620495,
+   "node_id": 620595,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "dialogo-remover-estreito-480": {
+   "frame": "Train · Diálogo · remover o ambiente · estreito (480 px)",
+   "frame_id": 637913,
+   "node_id": 637913,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "dialogo-remover-largo": {
+   "frame": "Train · Diálogo · remover o ambiente · largo",
+   "frame_id": 637681,
+   "node_id": 637781,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "dialogo-restaurar-ponto-estreito-480": {
+   "frame": "Train · Diálogo · restaurar ponto · estreito (480 px)",
+   "frame_id": 522429,
+   "node_id": 522429,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "dialogo-restaurar-ponto-largo": {
+   "frame": "Train · Diálogo · restaurar ponto · largo",
+   "frame_id": 520239,
+   "node_id": 520339,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "dialogo-termos-estreito-480": {
+   "frame": "Train · Diálogo · termos da NVIDIA · estreito (480 px)",
+   "frame_id": 638634,
+   "node_id": 638634,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ambiente"
+  },
+  "dialogo-termos-largo": {
+   "frame": "Train · Diálogo · termos da NVIDIA · largo",
+   "frame_id": 638387,
+   "node_id": 638487,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ambiente"
+  },
+  "divisoes-avaliacao-nao-selada-estreito-480": {
+   "frame": "Train · Divisões · avaliação não selada · estreito (480 px)",
+   "frame_id": 530314,
+   "node_id": 530314,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "divisoes-avaliacao-nao-selada-largo": {
+   "frame": "Train · Divisões · avaliação não selada · largo",
+   "frame_id": 529242,
+   "node_id": 529342,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "divisoes-e-contaminacao-estreito-480": {
+   "frame": "Train · Divisões e contaminação · estreito (480 px)",
+   "frame_id": 530398,
+   "node_id": 530398,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "divisoes-e-contaminacao-largo": {
+   "frame": "Train · Divisões e contaminação · largo",
+   "frame_id": 529461,
+   "node_id": 529561,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "execucao-cedendo-a-gpu-estreito-480": {
+   "frame": "Train · Execução · cedendo a GPU · estreito (480 px)",
+   "frame_id": 537683,
+   "node_id": 537683,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "execucao-cedendo-a-gpu-largo": {
+   "frame": "Train · Execução · cedendo a GPU · largo",
+   "frame_id": 536507,
+   "node_id": 536607,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "execucao-cedendo-a-gpu-largo-claro": {
+   "frame": "Train · Execução · cedendo a GPU · largo · claro",
+   "frame_id": 556479,
+   "node_id": 556579,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "execucao-estreito-480": {
+   "frame": "Train · Execução · estreito (480 px)",
+   "frame_id": 537582,
+   "node_id": 537582,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "execucao-estreito-480-claro": {
+   "frame": "Train · Execução · estreito (480 px) · claro",
+   "frame_id": 556378,
+   "node_id": 556378,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "execucao-falha-com-causa-provavel-estreito-480": {
+   "frame": "Train · Execução · falha com causa provável · estreito (480 px)",
+   "frame_id": 537793,
+   "node_id": 537793,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "execucao-falha-com-causa-provavel-largo": {
+   "frame": "Train · Execução · falha com causa provável · largo",
+   "frame_id": 536777,
+   "node_id": 536877,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "execucao-largo": {
+   "frame": "Train · Execução · largo",
+   "frame_id": 536246,
+   "node_id": 536346,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "execucao-largo-claro": {
+   "frame": "Train · Execução · largo · claro",
+   "frame_id": 556123,
+   "node_id": 556223,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "execucao-retomada-estreito-480": {
+   "frame": "Train · Execução · retomada · estreito (480 px)",
+   "frame_id": 537954,
+   "node_id": 537954,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "execucao-retomada-largo": {
+   "frame": "Train · Execução · retomada · largo",
+   "frame_id": 537238,
+   "node_id": 537338,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "execucao-sem-dados-ainda-estreito-480": {
+   "frame": "Train · Execução · sem dados ainda · estreito (480 px)",
+   "frame_id": 537903,
+   "node_id": 537903,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "execucao-sem-dados-ainda-largo": {
+   "frame": "Train · Execução · sem dados ainda · largo",
+   "frame_id": 537047,
+   "node_id": 537147,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "exportar-arquivo-grande-largo": {
+   "frame": "Train · Exportar · arquivo grande · largo",
+   "frame_id": 539447,
+   "node_id": 539547,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "exportar-concluido-estreito-480": {
+   "frame": "Train · Exportar · concluído · estreito (480 px)",
+   "frame_id": 540485,
+   "node_id": 540485,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "exportar-concluido-largo": {
+   "frame": "Train · Exportar · concluído · largo",
+   "frame_id": 539689,
+   "node_id": 539789,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "exportar-gguf-estreito-480": {
+   "frame": "Train · Exportar GGUF · estreito (480 px)",
+   "frame_id": 540274,
+   "node_id": 540274,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "exportar-gguf-largo": {
+   "frame": "Train · Exportar GGUF · largo",
+   "frame_id": 538966,
+   "node_id": 539066,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "exportar-gguf-largo-claro": {
+   "frame": "Train · Exportar GGUF · largo · claro",
+   "frame_id": 557347,
+   "node_id": 557447,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "exportar-llama-quantize-ausente-estreito-480": {
+   "frame": "Train · Exportar · llama-quantize ausente · estreito (480 px)",
+   "frame_id": 540375,
+   "node_id": 540375,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "exportar-llama-quantize-ausente-largo": {
+   "frame": "Train · Exportar · llama-quantize ausente · largo",
+   "frame_id": 539202,
+   "node_id": 539302,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-estreito-480": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · estreito (480 px)",
+   "frame_id": 624517,
+   "node_id": 624517,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-estreito-480-claro": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · estreito (480 px) · claro",
+   "frame_id": 625078,
+   "node_id": 625078,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-largo": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · largo",
+   "frame_id": 624104,
+   "node_id": 624204,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "fila-de-aprovacao-sairam-por-segredo-largo-claro": {
+   "frame": "Train · Fila de aprovação · saíram por segredo · largo · claro",
+   "frame_id": 624665,
+   "node_id": 624765,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "fila-vazia-estreito-480": {
+   "frame": "Train · Fila · vazia · estreito (480 px)",
+   "frame_id": 517348,
+   "node_id": 517348,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "fila-vazia-largo": {
+   "frame": "Train · Fila · vazia · largo",
+   "frame_id": 512960,
+   "node_id": 513060,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "geracoes-estreito-480": {
+   "frame": "Train · Gerações · estreito (480 px)",
+   "frame_id": 527521,
+   "node_id": 527521,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "geracoes-largo": {
+   "frame": "Train · Gerações · largo",
+   "frame_id": 525951,
+   "node_id": 526051,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "linha-do-tempo-dos-modelos-estreito-480": {
+   "frame": "Train · Linha do tempo dos modelos · estreito (480 px)",
+   "frame_id": 544334,
+   "node_id": 544334,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "linha-do-tempo-dos-modelos-estreito-480-claro": {
+   "frame": "Train · Linha do tempo dos modelos · estreito (480 px) · claro",
+   "frame_id": 558872,
+   "node_id": 558872,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "linha-do-tempo-dos-modelos-largo": {
+   "frame": "Train · Linha do tempo dos modelos · largo",
+   "frame_id": 544004,
+   "node_id": 544104,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "linha-do-tempo-dos-modelos-largo-claro": {
+   "frame": "Train · Linha do tempo dos modelos · largo · claro",
+   "frame_id": 558548,
+   "node_id": 558648,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-candidato-reprovado-largo": {
+   "frame": "Train · Modelos · candidato reprovado · largo",
+   "frame_id": 518768,
+   "node_id": 518868,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-candidato-reprovado-largo-claro": {
+   "frame": "Train · Modelos · candidato reprovado · largo · claro",
+   "frame_id": 553702,
+   "node_id": 553802,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-caso-a-caso-estreito-480": {
+   "frame": "Train · Modelos · candidato reprovado · caso a caso · estreito (480 px)",
+   "frame_id": 642427,
+   "node_id": 642427,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "caso a caso"
+  },
+  "modelos-caso-a-caso-largo": {
+   "frame": "Train · Modelos · candidato reprovado · caso a caso · largo",
+   "frame_id": 642061,
+   "node_id": 642161,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "caso a caso"
+  },
+  "modelos-fumaca-falhou-e-voltou-estreito-480": {
+   "frame": "Train · Modelos · fumaça falhou e voltou · estreito (480 px)",
+   "frame_id": 522195,
+   "node_id": 522195,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-fumaca-falhou-e-voltou-largo": {
+   "frame": "Train · Modelos · fumaça falhou e voltou · largo",
+   "frame_id": 519384,
+   "node_id": 519484,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-largo": {
+   "frame": "Train · Modelos · largo",
+   "frame_id": 518449,
+   "node_id": 518549,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-largo-claro": {
+   "frame": "Train · Modelos · largo · claro",
+   "frame_id": 552603,
+   "node_id": 552703,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-lista-estreito-480": {
+   "frame": "Train · Modelos · lista · estreito (480 px)",
+   "frame_id": 521887,
+   "node_id": 521887,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-lista-estreito-480-claro": {
+   "frame": "Train · Modelos · lista · estreito (480 px) · claro",
+   "frame_id": 552916,
+   "node_id": 552916,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-promocao-em-andamento-estreito-480": {
+   "frame": "Train · Modelos · promoção em andamento · estreito (480 px)",
+   "frame_id": 522129,
+   "node_id": 522129,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-promocao-em-andamento-largo": {
+   "frame": "Train · Modelos · promoção em andamento · largo",
+   "frame_id": 519081,
+   "node_id": 519181,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "modelos-promocao-estreito-480": {
+   "frame": "Train · Modelos · promoção · estreito (480 px)",
+   "frame_id": 521971,
+   "node_id": 521971,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-promocao-estreito-480-claro": {
+   "frame": "Train · Modelos · promoção · estreito (480 px) · claro",
+   "frame_id": 553000,
+   "node_id": 553000,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-registro-ativo-estreito-480": {
+   "frame": "Train · Modelos · registro · ativo · estreito (480 px)",
+   "frame_id": 617820,
+   "node_id": 617820,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "modelos-registro-ativo-estreito-480-claro": {
+   "frame": "Train · Modelos · registro · ativo · estreito (480 px) · claro",
+   "frame_id": 621721,
+   "node_id": 621721,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "modelos-registro-ativo-largo": {
+   "frame": "Train · Modelos · registro · ativo · largo",
+   "frame_id": 614781,
+   "node_id": 614881,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "modelos-registro-ativo-largo-claro": {
+   "frame": "Train · Modelos · registro · ativo · largo · claro",
+   "frame_id": 619467,
+   "node_id": 619567,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "modelos-registro-candidato-estreito-480": {
+   "frame": "Train · Modelos · registro · candidato · estreito (480 px)",
+   "frame_id": 617696,
+   "node_id": 617696,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "modelos-registro-candidato-estreito-480-claro": {
+   "frame": "Train · Modelos · registro · candidato · estreito (480 px) · claro",
+   "frame_id": 621663,
+   "node_id": 621663,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "modelos-registro-candidato-largo": {
+   "frame": "Train · Modelos · registro · candidato · largo",
+   "frame_id": 614359,
+   "node_id": 614459,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "modelos-registro-candidato-largo-claro": {
+   "frame": "Train · Modelos · registro · candidato · largo · claro",
+   "frame_id": 619211,
+   "node_id": 619311,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "modelos-registro-lista-estreito-480": {
+   "frame": "Train · Modelos · registro · lista · estreito (480 px)",
+   "frame_id": 617563,
+   "node_id": 617563,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "modelos-registro-lista-estreito-480-claro": {
+   "frame": "Train · Modelos · registro · lista · estreito (480 px) · claro",
+   "frame_id": 621596,
+   "node_id": 621596,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "modelos-reprovado-estreito-480": {
+   "frame": "Train · Modelos · reprovado · estreito (480 px)",
+   "frame_id": 522053,
+   "node_id": 522053,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-so-o-modelo-de-fabrica-estreito-480": {
+   "frame": "Train · Modelos · só o modelo de fábrica · estreito (480 px)",
+   "frame_id": 522260,
+   "node_id": 522260,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "modelos-so-o-modelo-de-fabrica-largo": {
+   "frame": "Train · Modelos · só o modelo de fábrica · largo",
+   "frame_id": 519686,
+   "node_id": 519786,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "pontuacoes-estreito-480": {
+   "frame": "Train · Pontuações · estreito (480 px)",
+   "frame_id": 527640,
+   "node_id": 527640,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "pontuacoes-largo": {
+   "frame": "Train · Pontuações · largo",
+   "frame_id": 526405,
+   "node_id": 526505,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "primeiro-uso-coleta-desligada-estreito-480": {
+   "frame": "Train · Primeiro uso · coleta desligada · estreito (480 px)",
+   "frame_id": 559363,
+   "node_id": 559363,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "primeiro-uso-coleta-desligada-estreito-480-claro": {
+   "frame": "Train · Primeiro uso · coleta desligada · estreito (480 px) · claro",
+   "frame_id": 559708,
+   "node_id": 559708,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "primeiro-uso-coleta-desligada-largo": {
+   "frame": "Train · Primeiro uso · coleta desligada · largo",
+   "frame_id": 558946,
+   "node_id": 559046,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "primeiro-uso-coleta-desligada-largo-claro": {
+   "frame": "Train · Primeiro uso · coleta desligada · largo · claro",
+   "frame_id": 559510,
+   "node_id": 559610,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "primeiro-uso-coleta-ligada-estreito-480": {
+   "frame": "Train · Primeiro uso · coleta ligada · estreito (480 px)",
+   "frame_id": 559432,
+   "node_id": 559432,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "primeiro-uso-coleta-ligada-largo": {
+   "frame": "Train · Primeiro uso · coleta ligada · largo",
+   "frame_id": 559150,
+   "node_id": 559250,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "prompts-estreito-480": {
+   "frame": "Train · Prompts · estreito (480 px)",
+   "frame_id": 527591,
+   "node_id": 527591,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "prompts-largo": {
+   "frame": "Train · Prompts · largo",
+   "frame_id": 526196,
+   "node_id": 526296,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "rastro-bruto-limpo-estreito-480": {
+   "frame": "Train · Rastro · bruto × limpo · estreito (480 px)",
+   "frame_id": 527350,
+   "node_id": 527350,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "rastro-bruto-limpo-largo": {
+   "frame": "Train · Rastro · bruto × limpo · largo",
+   "frame_id": 525386,
+   "node_id": 525486,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "rastro-conteudo-grande-estreito-480": {
+   "frame": "Train · Rastro · conteúdo grande · estreito (480 px)",
+   "frame_id": 527230,
+   "node_id": 527230,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "rastro-conteudo-grande-largo": {
+   "frame": "Train · Rastro · conteúdo grande · largo",
+   "frame_id": 525024,
+   "node_id": 525124,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "rastro-detalhe-estreito-480": {
+   "frame": "Train · Rastro · detalhe · estreito (480 px)",
+   "frame_id": 526994,
+   "node_id": 526994,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "rastro-detalhe-estreito-480-claro": {
+   "frame": "Train · Rastro · detalhe · estreito (480 px) · claro",
+   "frame_id": 554360,
+   "node_id": 554360,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "rastro-detalhe-largo": {
+   "frame": "Train · Rastro · detalhe · largo",
+   "frame_id": 524304,
+   "node_id": 524404,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "rastro-detalhe-largo-claro": {
+   "frame": "Train · Rastro · detalhe · largo · claro",
+   "frame_id": 554009,
+   "node_id": 554109,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "rastro-em-andamento-estreito-480": {
+   "frame": "Train · Rastro · em andamento · estreito (480 px)",
+   "frame_id": 527109,
+   "node_id": 527109,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "rastro-em-andamento-estreito-480-claro": {
+   "frame": "Train · Rastro · em andamento · estreito (480 px) · claro",
+   "frame_id": 622856,
+   "node_id": 622856,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "rastro-em-andamento-largo": {
+   "frame": "Train · Rastro · em andamento · largo",
+   "frame_id": 524661,
+   "node_id": 524761,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "rastro-em-andamento-largo-claro": {
+   "frame": "Train · Rastro · em andamento · largo · claro",
+   "frame_id": 622499,
+   "node_id": 622599,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "rastro-esperando-estreito-480": {
+   "frame": "Train · Rastro · conteúdo esperando a chamada · estreito (480 px)",
+   "frame_id": 644625,
+   "node_id": 644625,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-esperando-largo": {
+   "frame": "Train · Rastro · conteúdo esperando a chamada · largo",
+   "frame_id": 644273,
+   "node_id": 644373,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-fora-do-turno-estreito-480": {
+   "frame": "Train · Rastro · fora do turno · estreito (480 px)",
+   "frame_id": 645096,
+   "node_id": 645096,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-fora-do-turno-largo": {
+   "frame": "Train · Rastro · fora do turno · largo",
+   "frame_id": 644741,
+   "node_id": 644841,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "rastro-interrompido-estreito-480": {
+   "frame": "Train · Rastro · interrompido · estreito (480 px)",
+   "frame_id": 618449,
+   "node_id": 618449,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "rastro-interrompido-estreito-480-claro": {
+   "frame": "Train · Rastro · interrompido · estreito (480 px) · claro",
+   "frame_id": 622228,
+   "node_id": 622228,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "novo"
+  },
+  "rastro-interrompido-largo": {
+   "frame": "Train · Rastro · interrompido · largo",
+   "frame_id": 616257,
+   "node_id": 616357,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "rastro-interrompido-largo-claro": {
+   "frame": "Train · Rastro · interrompido · largo · claro",
+   "frame_id": 620721,
+   "node_id": 620821,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "novo"
+  },
+  "rastros-carregando-estreito-480": {
+   "frame": "Train · Rastros · carregando · estreito (480 px)",
+   "frame_id": 526793,
+   "node_id": 526793,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "rastros-carregando-largo": {
+   "frame": "Train · Rastros · carregando · largo",
+   "frame_id": 523621,
+   "node_id": 523721,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "rastros-estreito-480": {
+   "frame": "Train · Rastros · estreito (480 px)",
+   "frame_id": 526622,
+   "node_id": 526622,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "rastros-filtro-sem-resultado-estreito-480": {
+   "frame": "Train · Rastros · filtro sem resultado · estreito (480 px)",
+   "frame_id": 526749,
+   "node_id": 526749,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "rastros-filtro-sem-resultado-largo": {
+   "frame": "Train · Rastros · filtro sem resultado · largo",
+   "frame_id": 523405,
+   "node_id": 523505,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "rastros-ingestao-atrasada-estreito-480": {
+   "frame": "Train · Rastros · ingestão atrasada · estreito (480 px)",
+   "frame_id": 526858,
+   "node_id": 526858,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "rastros-ingestao-atrasada-largo": {
+   "frame": "Train · Rastros · ingestão atrasada · largo",
+   "frame_id": 523858,
+   "node_id": 523958,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "rastros-largo": {
+   "frame": "Train · Rastros · largo",
+   "frame_id": 522968,
+   "node_id": 523068,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "rastros-largo-claro": {
+   "frame": "Train · Rastros · largo · claro",
+   "frame_id": 554475,
+   "node_id": 554575,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "recompensas-codigo-nao-revisado-estreito-480": {
+   "frame": "Train · Recompensas · código não revisado · estreito (480 px)",
+   "frame_id": 535833,
+   "node_id": 535833,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "recompensas-codigo-nao-revisado-largo": {
+   "frame": "Train · Recompensas · código não revisado · largo",
+   "frame_id": 534543,
+   "node_id": 534643,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "recompensas-estreito-480": {
+   "frame": "Train · Recompensas · estreito (480 px)",
+   "frame_id": 535749,
+   "node_id": 535749,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "recompensas-largo": {
+   "frame": "Train · Recompensas · largo",
+   "frame_id": 534312,
+   "node_id": 534412,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "regras-de-coleta-estreito-480": {
+   "frame": "Train · Regras de coleta · estreito (480 px)",
+   "frame_id": 518110,
+   "node_id": 518110,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "regras-de-coleta-largo": {
+   "frame": "Train · Regras de coleta · largo",
+   "frame_id": 516099,
+   "node_id": 516199,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "regras-inclui-conteudo-de-fora-estreito-480": {
+   "frame": "Train · Regras · inclui conteúdo de fora · estreito (480 px)",
+   "frame_id": 518197,
+   "node_id": 518197,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "regras-inclui-conteudo-de-fora-largo": {
+   "frame": "Train · Regras · inclui conteúdo de fora · largo",
+   "frame_id": 516321,
+   "node_id": 516421,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  },
+  "sessoes-estreito-480": {
+   "frame": "Train · Sessões · estreito (480 px)",
+   "frame_id": 527463,
+   "node_id": 527463,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "sessoes-largo": {
+   "frame": "Train · Sessões · largo",
+   "frame_id": 525741,
+   "node_id": 525841,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "trabalhos-estreito-480": {
+   "frame": "Train · Trabalhos · estreito (480 px)",
+   "frame_id": 537505,
+   "node_id": 537505,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "ciclo"
+  },
+  "trabalhos-interrompido-estreito-480": {
+   "frame": "Train · Trabalhos · interrompido · estreito (480 px)",
+   "frame_id": 650912,
+   "node_id": 650912,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "peças que faltavam"
+  },
+  "trabalhos-interrompido-largo": {
+   "frame": "Train · Trabalhos · interrompido · largo",
+   "frame_id": 650587,
+   "node_id": 650687,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "trabalhos-largo": {
+   "frame": "Train · Trabalhos · largo",
+   "frame_id": 535926,
+   "node_id": 536026,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "trabalhos-largo-claro": {
+   "frame": "Train · Trabalhos · largo · claro",
+   "frame_id": 556743,
+   "node_id": 556843,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "ciclo"
+  },
+  "trabalhos-sem-memoria-largo": {
+   "frame": "Train · Trabalhos · falhou sem memória de vídeo · largo",
+   "frame_id": 654561,
+   "node_id": 654661,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "peças que faltavam"
+  },
+  "visao-geral-estreito-480": {
+   "frame": "Train · Visão geral · estreito (480 px)",
+   "frame_id": 510990,
+   "node_id": 510990,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "visao-geral-estreito-480-claro": {
+   "frame": "Train · Visão geral · estreito (480 px) · claro",
+   "frame_id": 550470,
+   "node_id": 550470,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "visao-geral-gpu-ocupada-largo": {
+   "frame": "Train · Visão geral · GPU ocupada · largo",
+   "frame_id": 510391,
+   "node_id": 510491,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "visao-geral-ingestao-parada-estreito-480": {
+   "frame": "Train · Visão geral · ingestão parada · estreito (480 px)",
+   "frame_id": 511169,
+   "node_id": 511169,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "igual"
+  },
+  "visao-geral-ingestao-parada-largo": {
+   "frame": "Train · Visão geral · ingestão parada · largo",
+   "frame_id": 510619,
+   "node_id": 510719,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "visao-geral-largo": {
+   "frame": "Train · Visão geral · largo",
+   "frame_id": 509942,
+   "node_id": 510042,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "visao-geral-largo-claro": {
+   "frame": "Train · Visão geral · largo · claro",
+   "frame_id": 550257,
+   "node_id": 550357,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "igual"
+  },
+  "visao-geral-primeiro-uso-estreito-480": {
+   "frame": "Train · Visão geral · primeiro uso · estreito (480 px)",
+   "frame_id": 511074,
+   "node_id": 511074,
+   "w": 480.0,
+   "h": 860.0,
+   "estado": "corrigido"
+  },
+  "visao-geral-primeiro-uso-largo": {
+   "frame": "Train · Visão geral · primeiro uso · largo",
+   "frame_id": 510161,
+   "node_id": 510261,
+   "w": 1640.0,
+   "h": 930.0,
+   "estado": "corrigido"
+  }
+ }
+}
