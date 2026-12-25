@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Driver da NVIDIA: na página `15 · Configurações (completas)`, o cartão "Placa de vídeo" em Sobre, só para quem tem uma placa NVIDIA, e os seus seis estados (disponível, instalando, reiniciar, falhou, em uso e sem versão), escuro e claro.
 - Memória sem o Kalango Mind: na página `17 · Agentes · criar e governar`, o cartão do Mind quando o app não está instalado (o glifo da memória, o aviso e "Abrir a Central de Apps", sem o número de itens nem a fila), escuro e claro, com a vitrine dos dois.
 - Tema claro do "Abrir com" (AppChooser), com a data e o indicador dos agentes na barra superior do quadro, e do cartão do Kalango Mind na Memória em Roboto, como o resto do claro do sistema (os dois tinham ficado em Inter); a vitrine clara dos dois exportada de novo.
 - Peças sem desenho: na página `39 · Kalango Mind`, o Explorador com a lista de vizinhos e sem nada em foco, e o "Por quê" com o nó escolhido e o traço do passo e com o passo clicado, em largo, média (1 024 px) e estreito (480 px), escuro e claro. Na página `16 · Diálogos do sistema`, o "Abrir com" do portal do sistema (AppChooser), escuro e claro. Na página `17 · Agentes · criar e governar`, a Memória com o cartão do Kalango Mind, escuro e claro. PNGs em `exports/vitrine/39-Kalango_Mind/`, `exports/vitrine/16-Diálogos_do_sistema/` e `exports/vitrine/17-Agentes-criar_e_governar/`.
