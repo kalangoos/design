@@ -1,7 +1,7 @@
 {
   "figcraft": "KalangoOS-DesignSystem.figcraft",
-  "sha256": "7ae7c4d15be694162fecdaf69ced70c21f4b135a9cecdeac6348d0c24978af00",
-  "bytes": 248033058,
+  "sha256": "5f8ce39c74d3875cc5788c22f79a99b4b03d0d8d1682bba4a43fa24adc776839",
+  "bytes": 221993667,
   "vitrine": [
     {
       "dir": "00-Capa",
@@ -13,6 +13,15 @@
       "dir": "01-Fundamentos",
       "files": [
         "Fundamentos.png"
+      ]
+    },
+    {
+      "dir": "15-Configurações_completas",
+      "files": [
+        "Configurações _ Sobre _ driver da NVIDIA _ claro.png",
+        "Configurações _ Sobre _ driver da NVIDIA.png",
+        "Configurações _ Sobre _ placa de vídeo _ estados _ claro.png",
+        "Configurações _ Sobre _ placa de vídeo _ estados.png"
       ]
     },
     {
